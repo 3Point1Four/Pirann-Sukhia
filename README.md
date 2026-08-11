@@ -1,2 +1,2 @@
-# Pirann-Sukhia
-My personal portfolio website 
+# Pirann Sukhia
+My personal portfolio 
